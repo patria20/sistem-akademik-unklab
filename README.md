@@ -10,6 +10,14 @@ Aplikasi ini merupakan prototipe yang berfokus pada lingkungan akademik Program 
 
 ---
 
+Anggota:
+Angginaloy, Syalom Mauren
+Alinus, Anggreiny
+Kembuan, Fledio Jonathan
+Salindeho, Arga Albert patria
+Tamuntuan, Avrilinri Tisyly
+Ticoalu, Jersey Priskila B
+
 ## 1. Identitas Visual dan Design System
 
 - **Tema Desain:** Professional University — Premium Academic Experience.
